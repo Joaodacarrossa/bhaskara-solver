@@ -1,0 +1,23 @@
+{
+  "name": "@jdslibs/bhaskara-solver",
+  "version": "1.0.0",
+  "description": "A simple Bhaskacara resolver",
+  "homepage": "https://github.com/Joaodacarrossa/bhaskara-solver#readme",
+  "bugs": {
+    "url": "https://github.com/Joaodacarrossa/bhaskara-solver/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Joaodacarrossa/bhaskara-solver.git"
+  },
+  "license": "ISC",
+  "author": "Joaodacarrossa",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
